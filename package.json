@@ -9,20 +9,21 @@
   "private": false,
   "devDependencies": {
     "@stylistic/eslint-plugin": "^5.6.1",
-    "esbuild":                  "^0.25.0",
-    "eslint":                   "^9.39.1",
-    "typescript":               "^5.8.2",
-    "typescript-eslint":        "^8.48.1"
+    "esbuild": "^0.25.0",
+    "eslint": "^9.39.1",
+    "pegjs": "^0.10.0",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.48.1"
   },
   "dependencies": {
     "chroma-js": "^2.4.2"
   },
   "scripts": {
-    "build":     "node ./scripts/build.mjs",
-    "lint":      "npm exec eslint",
-    "minify":    "node ./scripts/minify.mjs",
-    "release":   "echo Not yet implemented...",
+    "build": "node ./scripts/build.mjs",
+    "lint": "npm exec eslint",
+    "minify": "node ./scripts/minify.mjs",
+    "release": "echo Not yet implemented...",
     "typecheck": "tsc --noEmit",
-    "watch":     "node ./scripts/watch.mjs"
+    "watch": "node ./scripts/watch.mjs"
   }
 }
